@@ -1,0 +1,35 @@
+name: Calculator
+options:
+  bundleIdPrefix: com.local
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+targets:
+  Calculator:
+    type: application
+    platform: iOS
+    sources:
+      - path: CalculatorApp
+    info:
+      path: CalculatorApp/Info.plist
+      properties:
+        CFBundleDisplayName: 计算器
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UIUserInterfaceStyle: Dark
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIDeviceFamily:
+          - 1
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.calculator
+        SWIFT_VERSION: "5.9"
+        CODE_SIGN_STYLE: Automatic
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        TARGETED_DEVICE_FAMILY: "1"
+    scheme:
+      testTargets: []
+      gatherCoverageData: false
